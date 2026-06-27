@@ -3,47 +3,100 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pagina Pessoal</title>
+    <title>Personal Page</title>
   </head>
   <body>
     <header>
-      <h4></h4>
-      <main>
-        <h1></h1>
-        <h3></h3>
-        <img src="" alt="" />
-        <section class="about">
-          <h3></h3>
-          <p></p>
-          <p></p>
-          <img src="" alt="" />
-        </section>
-        <section class="projects">
-          <ul>
-            <li>
-              <p></p>
-              <img src="" alt="" />
-            </li>
-            <li>
-              <p></p>
-              <img src="" alt="" />
-            </li>
-            <li>
-              <p></p>
-              <img src="" alt="" />
-            </li>
-          </ul>
-        </section>
-        <section class="contact">
-          <nav>
-            <ul>
-              <li><a href=""></a></li>
-              <li><a href=""></a></li>
-              <li><a href=""></a></li>
-            </ul>
-          </nav>
-        </section>
-      </main>
+      <h4>Daniel Antonio</h4>
+      <nav class="navigation">
+        <ul class="sectionLinks">
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#projects">Projetos</a></li>
+          <li><a href="#contact">Contatos</a></li>
+        </ul>
+      </nav>
     </header>
+    <main>
+      <section id="tittle">
+        <h1>Olá, <br />Meu nome é Daniel Antonio</h1>
+        <h3>Estudante de Computação na UFMG</h3>
+        <img src="https://placehold.co/400" alt="" />
+      </section>
+      <section id="about">
+        <h3>Sobre</h3>
+        <p>
+          Sou um estudante do Trono Comum em Computação na Universidade Federal
+          de Minas Gerais (UFMG). Busco me desafiar e tirar proveito das
+          adversidades. Atualmente estou participando do programa Treinee da
+          iJunior e concluindo meu primeiro perído da gradução.
+        </p>
+      </section>
+      <section id="projects">
+        <ul>
+          <li>
+            <h5>Aplicativo de Calendário</h5>
+            <p>
+              Feito em 2022 com o objetivo de aprender React TS, base de dados
+              (firebase/google) e outras ferramentas.
+            </p>
+            <a href="https://github.com/DanielAntnio/Calendar_App">Github</a>
+            <img src="./assets/images/calendario.png" alt="imagem do site" />
+          </li>
+          <li>
+            <h5>
+              Aplicativo de celular - catálogo de ONGs para adoção de animais
+            </h5>
+            <p>
+              Feito em 2024 para um trabalho escolar focado nos mals-tratos aos
+              animais e na adoção responsável. O aplicativo é um catálogo
+              simples de ONGs que trabalham com adoção e apadrinhamento de
+              animais na região de BH. O aplicativo foi feito com base de dados
+              (firebase) para facilitar a adição de novas ONGs ao catálogo.
+            </p>
+            <a href="https://github.com/DanielAntnio/Mostra-Marista/"></a>
+            <img
+              src="./assets/images/catalogo.jpeg"
+              alt="imagem do aplicativo"
+            />
+          </li>
+        </ul>
+      </section>
+      <section id="contact">
+        <ul>
+          <li>
+            <a href="https://github.com/DanielAntnio">
+              <img
+                class="icon"
+                src="./assets/svgs/github.svg"
+                alt="github logo"
+                height="40"
+              />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/danielantnio8679/">
+              <img
+                class="icon"
+                src="./assets/svgs/instagram.svg"
+                alt="instagram logo"
+                height="40"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/daniel-ant%C3%B4nio-a452802b3/"
+            >
+              <img
+                class="icon"
+                src="./assets/svgs/linkedin.svg"
+                alt="linkedin logo"
+                height="40"
+              />
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
   </body>
 </html>
