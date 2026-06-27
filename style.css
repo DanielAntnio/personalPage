@@ -50,6 +50,12 @@ small {
     --secondary: #d8b9f3;
     --accent: #dcb66a;
   }
+
+  .icon {
+    filter: invert(7%) sepia(90%) saturate(361%) hue-rotate(228deg)
+      brightness(95%) contrast(108%);
+    /* made with https://codepen.io/sosuke/pen/Pjoqqp */
+  }
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -58,6 +64,12 @@ small {
     --primary: #8530cf;
     --secondary: #2b0c46;
     --accent: #956f23;
+  }
+
+  .icon {
+    filter: invert(100%) sepia(23%) saturate(5107%) hue-rotate(183deg)
+      brightness(102%) contrast(94%);
+    /* made with https://codepen.io/sosuke/pen/Pjoqqp */
   }
 }
 
