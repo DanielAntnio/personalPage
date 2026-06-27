@@ -42,4 +42,24 @@ small {
   font-size: 0.75rem; /* 12px */
 }
 
-/* Made with https://www.realtimecolors.com */
+@media (prefers-color-scheme: light) {
+  :root {
+    --text: #12071d;
+    --background: #faf7fd;
+    --primary: #8530cf;
+    --secondary: #d8b9f3;
+    --accent: #dcb66a;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #ede2f8;
+    --background: #050208;
+    --primary: #8530cf;
+    --secondary: #2b0c46;
+    --accent: #956f23;
+  }
+}
+
+/* Made using https://www.realtimecolors.com */
+
