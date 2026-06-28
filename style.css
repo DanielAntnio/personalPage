@@ -98,6 +98,7 @@ header {
   padding: 2rem 5vw;
   background: var(--background);
   background: linear-gradient(180deg, var(--background) 95%, var(--background-alternative));
+  align-items: center;
 }
 
 header h4 {
@@ -122,6 +123,7 @@ p {
   justify-content: space-between;
   list-style-type: none;
   gap: 1rem;
+  align-items: center;
 }
 
 .sectionLinks a {
@@ -204,6 +206,10 @@ em {
 #projects li {
   display: flex;
   flex-direction: column;
+}
+
+#projects li p {
+  text-align: justify;
 }
 
 #projects li img {
