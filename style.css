@@ -1,0 +1,273 @@
+@import url("https://fonts.googleapis.com/css2?family=Limelight&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+body {
+  font-family: "Nunito";
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Limelight";
+  font-weight: 700;
+}
+
+html {
+  font-size: 100%;
+} /* 16px */
+
+h1 {
+  font-size: 4.21rem; /* 67.36px */
+}
+
+h2 {
+  font-size: 3.158rem; /* 50.56px */
+}
+
+h3 {
+  font-size: 2.369rem; /* 37.92px */
+}
+
+h4 {
+  font-size: 1.777rem; /* 28.48px */
+}
+
+h5 {
+  font-size: 1.333rem; /* 21.28px */
+}
+
+small {
+  font-size: 0.75rem; /* 12px */
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --text: #0d0d0d;
+    --background: #f0f0f0;
+    --background-alternative: #e2e2e2;
+    --primary: #6d3acc;
+    --secondary: #bf43ca;
+    --accent: #cdb60a;
+  }
+
+  .icon {
+    filter: invert(0%) sepia(19%) saturate(202%) hue-rotate(3deg)
+      brightness(91%) contrast(89%);
+    /* made with https://codepen.io/sosuke/pen/Pjoqqp */
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f2f2f2;
+    --background: #121212;
+    --background-alternative: #1d1d1d;
+    --primary: #a682e7;
+    --secondary: #754983;
+    --accent: #f5de35;
+  }
+
+  .icon {
+    filter: invert(100%) sepia(2%) saturate(157%) hue-rotate(285deg)
+      brightness(117%) contrast(90%);
+    /* made with https://codepen.io/sosuke/pen/Pjoqqp */
+  }
+}
+/* Made using https://www.realtimecolors.com */
+
+html,
+body {
+  color: var(--text);
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+}
+
+body {
+  background-color: var(--background);
+}
+
+b {
+  font-weight: bolder;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem 5vw;
+  background: var(--background);
+  background: linear-gradient(180deg, var(--background) 95%, var(--background-alternative));
+  align-items: center;
+}
+
+header h4 {
+  margin: 0;
+}
+
+p {
+  font-size: 1.25rem;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.sectionLinks {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  list-style-type: none;
+  gap: 1rem;
+  align-items: center;
+}
+
+.sectionLinks a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: 0.25s;
+}
+
+.sectionLinks a:hover {
+  color: var(--accent);
+  font-size: 1.125rem;
+}
+
+.sectionLinks a:focus {
+  color: var(--secondary);
+  font-size: 1rem;
+  transition: 0.05s;
+}
+
+main {
+  padding: 2.5rem 10vw 0;
+  display: grid;
+  background-color: var(--background-alternative);
+}
+
+main hr {
+  width: 100%;
+  border: solid var(--secondary) 1px;
+}
+
+em {
+  text-decoration: underline var(--accent) 0.25rem;
+}
+
+#tittleSection {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#tittleSection .textContainer {
+  padding: 1.5rem 0;
+  text-align: center;
+  gap: 0.5rem;
+}
+
+.tittle,
+.subtittle {
+  backdrop-filter: var(--primary);
+  margin: 0;
+}
+
+#tittleSection img {
+  border-radius: 100%;
+  aspect-ratio: 1 / 1;
+  width: clamp(200px, 20vw, 275px);
+  min-height: 200px;
+  transition: 0.5s;
+}
+
+#tittleSection img:hover {
+  transform: scale(1.15);
+  transition: 0.5s;
+}
+
+#about {
+  align-self: center;
+}
+
+#about p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+#projects ul {
+  list-style: none;
+}
+
+#projects li {
+  display: flex;
+  flex-direction: column;
+}
+
+#projects li p {
+  text-align: justify;
+}
+
+#projects li img {
+  transition: 0.5s;
+  order: -1;
+  width: max(200px, 100%);
+}
+
+#projects li img:hover {
+  transition: 0.5s;
+  transform: scale(1.05);
+  box-shadow: 0 0 0.25rem 0 var(--accent);
+  -webkit-box-shadow: 0 0 0.25rem 0 var(--accent);
+  -moz-box-shadow: 0 0 0.25rem 0 var(--accent);
+}
+
+#projects li h5 {
+  order: -2;
+}
+
+#contact ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+}
+
+.icon {
+  transition: 0.5s;
+}
+
+.icon:hover {
+  transition: 0.5s;
+  transform: scale(1.25);
+}
+
+@media (width >= 1150px) {
+  main {
+    grid-template-columns: 1.5fr 1fr;
+  }
+
+  main hr,
+  #projects,
+  #contact {
+    grid-column: 1 / 3;
+  }
+
+  #projects li {
+    display: grid;
+    grid-template-columns: 1fr clamp(200px, 25vw, 80%);
+    grid-template-rows: auto 1fr;
+    column-gap: 2.5rem;
+    row-gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  #projects li a {
+    grid-column: 2 / 3;
+    grid-row: 1 / 3;
+  }
+}
