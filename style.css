@@ -1,7 +1,7 @@
-@import url("https://fonts.googleapis.com/css?family=Inter:700|Inter:400");
+@import url("https://fonts.googleapis.com/css2?family=Limelight&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
 
 body {
-  font-family: "Inter";
+  font-family: "Nunito";
   font-weight: 400;
 }
 
@@ -10,7 +10,7 @@ h2,
 h3,
 h4,
 h5 {
-  font-family: "Inter";
+  font-family: "Limelight";
   font-weight: 700;
 }
 
@@ -44,35 +44,36 @@ small {
 
 @media (prefers-color-scheme: light) {
   :root {
-    --text: #12071d;
-    --background: #faf7fd;
-    --primary: #8530cf;
-    --secondary: #d8b9f3;
-    --accent: #dcb66a;
+    --text: #0d0d0d;
+    --background: #f0f0f0;
+    --background-alternative: #e2e2e2;
+    --primary: #6d3acc;
+    --secondary: #bf43ca;
+    --accent: #cdb60a;
   }
 
   .icon {
-    filter: invert(7%) sepia(90%) saturate(361%) hue-rotate(228deg)
-      brightness(95%) contrast(108%);
+    filter: invert(0%) sepia(19%) saturate(202%) hue-rotate(3deg)
+      brightness(91%) contrast(89%);
     /* made with https://codepen.io/sosuke/pen/Pjoqqp */
   }
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #ede2f8;
-    --background: #050208;
-    --primary: #8530cf;
-    --secondary: #2b0c46;
-    --accent: #956f23;
+    --text: #f2f2f2;
+    --background: #121212;
+    --background-alternative: #1d1d1d;
+    --primary: #a682e7;
+    --secondary: #754983;
+    --accent: #f5de35;
   }
 
   .icon {
-    filter: invert(100%) sepia(23%) saturate(5107%) hue-rotate(183deg)
-      brightness(102%) contrast(94%);
+    filter: invert(100%) sepia(2%) saturate(157%) hue-rotate(285deg)
+      brightness(117%) contrast(90%);
     /* made with https://codepen.io/sosuke/pen/Pjoqqp */
   }
 }
-
 /* Made using https://www.realtimecolors.com */
 
 html,
@@ -87,10 +88,16 @@ body {
   background-color: var(--background);
 }
 
+b {
+  font-weight: bolder;
+}
+
 header {
   display: flex;
   justify-content: space-between;
-  padding: 1rem 2rem;
+  padding: 2rem 5vw;
+  background: var(--background);
+  background: linear-gradient(180deg, var(--background) 95%, var(--background-alternative));
 }
 
 header h4 {
@@ -98,7 +105,7 @@ header h4 {
 }
 
 p {
-  font-size: 1.25rem
+  font-size: 1.25rem;
 }
 
 .navigation {
@@ -118,42 +125,67 @@ p {
 }
 
 .sectionLinks a {
-  color: var(--text);
+  color: var(--primary);
   text-decoration: none;
+  transition: 0.25s;
 }
 
-img {
-  text-wrap-mode: wrap;
+.sectionLinks a:hover {
+  color: var(--accent);
+  font-size: 1.125rem;
+}
+
+.sectionLinks a:focus {
+  color: var(--secondary);
+  font-size: 1rem;
+  transition: 0.05s;
 }
 
 main {
-  margin: 0 10vw;
+  padding: 2.5rem 10vw 0;
   display: grid;
+  background-color: var(--background-alternative);
 }
 
-#tittle {
+main hr {
+  width: 100%;
+  border: solid var(--secondary) 1px;
+}
+
+em {
+  text-decoration: underline var(--accent) 0.25rem;
+}
+
+#tittleSection {
   display: flex;
   flex-direction: column-reverse;
   justify-content: space-between;
   align-items: center;
 }
 
-#tittle .textContainer {
+#tittleSection .textContainer {
   padding: 1.5rem 0;
   text-align: center;
   gap: 0.5rem;
 }
 
-#tittle h2,
-#tittle h4 {
+.tittle,
+.subtittle {
+  backdrop-filter: var(--primary);
   margin: 0;
 }
 
-#tittle img {
+#tittleSection img {
   border-radius: 100%;
   aspect-ratio: 1 / 1;
   width: clamp(200px, 20vw, 275px);
   min-height: 200px;
+  transition: 0.5s;
+}
+
+#tittleSection img:hover {
+  transform: scale(1.15);
+  transition: 0.5s;
 }
 
 #about {
@@ -175,8 +207,17 @@ main {
 }
 
 #projects li img {
+  transition: 0.5s;
   order: -1;
   width: max(200px, 100%);
+}
+
+#projects li img:hover {
+  transition: 0.5s;
+  transform: scale(1.05);
+  box-shadow: 0 0 0.25rem 0 var(--accent);
+  -webkit-box-shadow: 0 0 0.25rem 0 var(--accent);
+  -moz-box-shadow: 0 0 0.25rem 0 var(--accent);
 }
 
 #projects li h5 {
@@ -190,11 +231,21 @@ main {
   gap: 2.5rem;
 }
 
+.icon {
+  transition: 0.5s;
+}
+
+.icon:hover {
+  transition: 0.5s;
+  transform: scale(1.25);
+}
+
 @media (width >= 1150px) {
   main {
     grid-template-columns: 1.5fr 1fr;
   }
 
+  main hr,
   #projects,
   #contact {
     grid-column: 1 / 3;
@@ -203,7 +254,7 @@ main {
   #projects li {
     display: grid;
     grid-template-columns: 1fr clamp(200px, 25vw, 80%);
-    grid-template-rows: repeat(2, 1fr);
+    grid-template-rows: auto 1fr;
     column-gap: 2.5rem;
     row-gap: 0.5rem;
     margin-bottom: 1rem;
